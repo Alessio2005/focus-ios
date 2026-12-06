@@ -1,0 +1,136 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Views/OnboardingView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Je kunt dit ook later doen in Instellingen.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ga door",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Aan de slag",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Welkom bij\nOutstudy",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Eén blok, één taak",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "Plan een telefoonvrij studieblok met één concrete taak. Vrij of met Pomodoro-rondes.",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Afleiding op slot",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "De apps die jou afleiden gaan op slot. Bellen en berichten blijven werken.",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 62
+        }
+      },
+      {
+        "comment": "",
+        "key": "Parkeer je gedachten",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schiet je iets te binnen? Zet het op je parkeerlijst en ga door.",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "Strijd om de top",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verdien XP, houd je streak vast en klim op de ranglijst met je vrienden.",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schermtijd",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Outstudy gebruikt Schermtijd van iOS om apps te blokkeren. Je kiest zelf welke apps. Alles blijft op je iPhone.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Toestemming gegeven",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geef toegang",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 92
+        }
+      }
+    ]
+  },
+  "version": 1
+}
