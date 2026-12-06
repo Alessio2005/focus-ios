@@ -1,0 +1,24 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Store/ScreenTimeManager.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Toestemming mislukt: %@",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bewaking starten mislukt: %@",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 118
+        }
+      }
+    ]
+  },
+  "version": 1
+}

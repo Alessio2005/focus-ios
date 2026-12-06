@@ -1,0 +1,40 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Domain/Models.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Antraciet",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Staal",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Zilver",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Grafiet",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 88
+        }
+      }
+    ]
+  },
+  "version": 1
+}

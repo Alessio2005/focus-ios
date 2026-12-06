@@ -1,0 +1,288 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Store/AppStore.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "De opslagmap kon niet worden beveiligd (%@).",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Social media",
+        "location": {
+          "startingColumn": 90,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "Opslaan is mislukt (%@): %@",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "Studieblok niet gestart: geef Schermtijd-toestemming en kies apps in je blokkeerlijst.",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 143
+        }
+      },
+      {
+        "comment": "",
+        "key": "Achtergrondbewaking lukte niet (%@). Open Outstudy na je blok om de apps vrij te geven.",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pauze!",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 204
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ronde %lld zit erop. Even %lld min pauze.",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 205
+        }
+      },
+      {
+        "comment": "",
+        "key": "Weer focussen",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 207
+        }
+      },
+      {
+        "comment": "",
+        "key": "Studieblok klaar",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 212
+        }
+      },
+      {
+        "comment": "",
+        "key": "Goed gedaan! Open Outstudy voor je beloning.",
+        "location": {
+          "startingColumn": 15,
+          "startingLine": 213
+        }
+      },
+      {
+        "comment": "",
+        "key": "De pauze kon niet automatisch eindigen. Open Outstudy om weer te blokkeren.",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 248
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schermtijd-toestemming is tijdens je blok uitgezet. Dit blok telt daarom niet voor beloningen.",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 282
+        }
+      },
+      {
+        "comment": "",
+        "key": "De tijdelijke export kon niet worden verwijderd: %@",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 408
+        }
+      },
+      {
+        "comment": "",
+        "key": "Niet alles kon worden gewist: %@. Probeer het opnieuw of verwijder de app.",
+        "location": {
+          "startingColumn": 15,
+          "startingLine": 415
+        }
+      },
+      {
+        "comment": "",
+        "key": "Social media",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 441
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hoofdstuk 3 samenvatten",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 470
+        }
+      },
+      {
+        "comment": "",
+        "key": "Statistiek",
+        "location": {
+          "startingColumn": 137,
+          "startingLine": 470
+        }
+      },
+      {
+        "comment": "",
+        "key": "Oefentoets maken",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 471
+        }
+      },
+      {
+        "comment": "",
+        "key": "Statistiek",
+        "location": {
+          "startingColumn": 130,
+          "startingLine": 471
+        }
+      },
+      {
+        "comment": "",
+        "key": "Literatuur zoeken",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 472
+        }
+      },
+      {
+        "comment": "",
+        "key": "Onderzoek",
+        "location": {
+          "startingColumn": 131,
+          "startingLine": 472
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verslag schrijven",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 473
+        }
+      },
+      {
+        "comment": "",
+        "key": "Design Challenge",
+        "location": {
+          "startingColumn": 131,
+          "startingLine": 473
+        }
+      },
+      {
+        "comment": "",
+        "key": "Flashcards herhalen",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "Psychologie",
+        "location": {
+          "startingColumn": 133,
+          "startingLine": 474
+        }
+      },
+      {
+        "comment": "",
+        "key": "Persona uitwerken",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 475
+        }
+      },
+      {
+        "comment": "",
+        "key": "Design Challenge",
+        "location": {
+          "startingColumn": 131,
+          "startingLine": 475
+        }
+      },
+      {
+        "comment": "",
+        "key": "College terugkijken",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 476
+        }
+      },
+      {
+        "comment": "",
+        "key": "Onderzoek",
+        "location": {
+          "startingColumn": 133,
+          "startingLine": 476
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mail docent over deadline",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 489
+        }
+      },
+      {
+        "comment": "",
+        "key": "Boodschappen bestellen",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 490
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hoofdstuk 3 samenvatten",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 496
+        }
+      },
+      {
+        "comment": "",
+        "key": "Statistiek",
+        "location": {
+          "startingColumn": 127,
+          "startingLine": 496
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mail docent over deadline",
+        "location": {
+          "startingColumn": 78,
+          "startingLine": 498
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hoofdstuk 3 samenvatten",
+        "location": {
+          "startingColumn": 65,
+          "startingLine": 500
+        }
+      }
+    ]
+  },
+  "version": 1
+}

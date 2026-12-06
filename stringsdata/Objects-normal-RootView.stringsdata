@@ -1,0 +1,72 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Views/RootView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Vrienden",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Vandaag",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "Inzicht",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ranglijst",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beloningen",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Blokkeren",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "Meer",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 104
+        }
+      }
+    ]
+  },
+  "version": 1
+}
