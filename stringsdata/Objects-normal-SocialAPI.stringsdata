@@ -1,0 +1,168 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Social/SocialAPI.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "E-mailadres of wachtwoord klopt niet.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 79
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je bent uitgelogd. Log opnieuw in om je vrienden te zien.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Deze gebruikersnaam is al bezet.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Deze gebruikersnaam is niet toegestaan. Kies een andere.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kies eerst een gebruikersnaam.",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "Een account kan vanaf 16 jaar. Jonger? Dan gebruik je Outstudy gewoon zonder account.",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Jullie zijn al vrienden.",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Er staat al een vriendschapsverzoek open.",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je hebt het maximum van 200 vrienden bereikt.",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je hebt al 50 verzoeken openstaan. Wacht tot er een paar beantwoord zijn.",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dat is te veel tekst in één keer.",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apple is even niet bereikbaar. Probeer het later opnieuw.",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Niet gevonden. Controleer de gebruikersnaam of code.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dat kan niet.",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 93
+        }
+      },
+      {
+        "comment": "",
+        "key": "Even te veel pogingen. Probeer het over %lld minuten opnieuw.",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Even te veel pogingen. Probeer het later opnieuw.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geen verbinding met internet. De rest van Outstudy werkt gewoon.",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "De vriendenserver doet het even niet. Probeer het later opnieuw.",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 98
+        }
+      },
+      {
+        "comment": "",
+        "key": "Er ging iets mis met de verbinding. Probeer het opnieuw.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 99
+        }
+      },
+      {
+        "comment": "",
+        "key": "Controleer wat je hebt ingevuld.",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 81
+        }
+      }
+    ]
+  },
+  "version": 1
+}

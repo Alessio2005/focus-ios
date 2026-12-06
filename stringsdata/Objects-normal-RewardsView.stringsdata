@@ -1,0 +1,216 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Views/RewardsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Beloningen",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "munten",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "streak",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "min pauze",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "freezes",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Zo verdien je",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Prestaties",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Accentkleur",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 59
+        }
+      },
+      {
+        "comment": "",
+        "key": "Level %lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 15
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nog %lld XP tot level %lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 20
+        }
+      },
+      {
+        "comment": "",
+        "key": "Voortgang naar level %lld",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "XP",
+        "location": {
+          "startingColumn": 62,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "1 XP per gefocuste minuut, 20% extra als je geen geblokkeerde app probeert.",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Munten",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "1 munt per 10 minuten en %lld per prestatie.",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pauzetegoed",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "10 minuten per 50 minuten focus. Te gebruiken tijdens een blok, niet in strikte modus.",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 40
+        }
+      },
+      {
+        "comment": "",
+        "key": "Streak-freeze",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Elke 7 dagen streak één freeze (max %lld). Die redt je streak als je een dag mist.",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 42
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld van %lld behaald",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Behaald",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nog niet behaald",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Koop een andere accentkleur met je munten.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "In gebruik",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 98
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gebruik",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 100
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld munten",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 106
+        }
+      }
+    ]
+  },
+  "version": 1
+}

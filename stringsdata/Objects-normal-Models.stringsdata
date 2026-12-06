@@ -1,0 +1,56 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Domain/Models.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Blauw",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "Oranje",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 85
+        }
+      },
+      {
+        "comment": "",
+        "key": "Groen",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Indigo",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Roze",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Zeegroen",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 89
+        }
+      }
+    ]
+  },
+  "version": 1
+}

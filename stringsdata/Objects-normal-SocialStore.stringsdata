@@ -1,0 +1,32 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Social/SocialStore.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Je hebt een uitnodiging gekregen. Ga naar Meer > Vrienden en ranglijst om een account te maken of in te loggen.",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 276
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je bent nu vrienden met %@.",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 269
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uitnodiging geaccepteerd.",
+        "location": {
+          "startingColumn": 84,
+          "startingLine": 269
+        }
+      }
+    ]
+  },
+  "version": 1
+}

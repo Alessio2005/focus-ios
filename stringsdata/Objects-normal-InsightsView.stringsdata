@@ -1,0 +1,168 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Views/InsightsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Overig",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "Inzicht",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 106
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schermtijd per app zie je in iOS-instellingen > Schermtijd. Apple geeft die cijfers niet direct aan apps.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 102
+        }
+      },
+      {
+        "comment": "",
+        "key": "deze week",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "blokken af",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "pogingen",
+        "location": {
+          "startingColumn": 64,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "Minuten per dag",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Per vak",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geschiedenis",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stippellijn: streakdoel van %lld minuten per dag.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dag",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "Minuten",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Streakdoel",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 56
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nog geen blokken",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je afgeronde studieblokken verschijnen hier.",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 93
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld min",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 112
+        }
+      },
+      {
+        "comment": "",
+        "key": "vaste tijd",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 114
+        }
+      },
+      {
+        "comment": "",
+        "key": "+%lld XP",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "Afgerond",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 122
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gestopt",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 122
+        }
+      }
+    ]
+  },
+  "version": 1
+}

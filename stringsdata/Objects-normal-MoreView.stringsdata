@@ -1,0 +1,592 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Views/MoreView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Meer",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Parkeerlijst",
+        "location": {
+          "startingColumn": 67,
+          "startingLine": 10
+        }
+      },
+      {
+        "comment": "",
+        "key": "Instellingen",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacy en je gegevens",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 12
+        }
+      },
+      {
+        "comment": "",
+        "key": "Over Outstudy",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 13
+        }
+      },
+      {
+        "comment": "",
+        "key": "Parkeerlijst",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nieuwe gedachte",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "Toevoegen",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 38
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pak je geparkeerde gedachten op na je blok.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 42
+        }
+      },
+      {
+        "comment": "",
+        "key": "Niets geparkeerd",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gedachten die je tijdens een blok parkeert, verschijnen hier.",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Verwijder",
+        "location": {
+          "startingColumn": 90,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Toegestaan",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Geweigerd",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nog niet gevraagd",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Onbekend",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 93
+        }
+      },
+      {
+        "comment": "",
+        "key": "Instellingen",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 183
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alles uitzetten?",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alles wissen?",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 196
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rechten",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 99
+        }
+      },
+      {
+        "comment": "",
+        "key": "Weergave",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schermtijd",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 100
+        }
+      },
+      {
+        "comment": "",
+        "key": "Toestemming vragen",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 102
+        }
+      },
+      {
+        "comment": "",
+        "key": "Meldingen toestaan",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 104
+        }
+      },
+      {
+        "comment": "",
+        "key": "Taal",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 108
+        }
+      },
+      {
+        "comment": "",
+        "key": "Taal kiezen in iOS-instellingen",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Zoals iPhone",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 115
+        }
+      },
+      {
+        "comment": "",
+        "key": "Taal",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 126
+        }
+      },
+      {
+        "comment": "",
+        "key": "Standaard gebruikt de app de taal van je iPhone. Kies je hier een andere taal, dan geldt die ook voor meldingen en het blokkeerscherm.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 128
+        }
+      },
+      {
+        "comment": "",
+        "key": "Thema",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 132
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je naam (voor de begroeting)",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Naam opslaan",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "Systeem",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 136
+        }
+      },
+      {
+        "comment": "",
+        "key": "Licht",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Donker",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 138
+        }
+      },
+      {
+        "comment": "",
+        "key": "Taak tonen in meldingen en blokkeerscherm",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacy",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 157
+        }
+      },
+      {
+        "comment": "",
+        "key": "Meldingen kunnen op je vergrendelscherm staan en anderen kunnen meekijken op je blokkeerscherm. Staat dit uit, dan zie je daar alleen algemene teksten zoals \"Ronde 2 begint\".",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 159
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alle limieten en vaste tijden uitzetten",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 163
+        }
+      },
+      {
+        "comment": "",
+        "key": "Noodknop: stopt alle limieten en vaste studietijden en heft hun blokkades op.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 165
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wat staat er op deze telefoon?",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 174
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uitleg opnieuw bekijken",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 175
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alle gegevens wissen",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "Deel export (JSON)",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 170
+        }
+      },
+      {
+        "comment": "",
+        "key": "Exporteren is mislukt: %@",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 213
+        }
+      },
+      {
+        "comment": "",
+        "key": "Exporteer mijn gegevens (JSON)",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 172
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gegevens",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 178
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alles staat alleen op deze telefoon. Alleen met een vriendenaccount gaan de totalen die jij kiest naar de vriendenserver. De export bevat je profiel, blokken, taken en parkeerlijst en wordt verwijderd zodra je dit scherm verlaat.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 180
+        }
+      },
+      {
+        "comment": "",
+        "key": "Uitzetten",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 194
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wissen",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 197
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alle gegevens zijn gewist.",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 221
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je blokken, taken, XP, munten, streak, lijsten, vaste studietijden, parkeerlijst, meldingen en exports worden verwijderd en je wordt uitgelogd bij Vrienden. Dit kan niet ongedaan worden. Je vriendenaccount verwijder je bij Vrienden > Account.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 199
+        }
+      },
+      {
+        "comment": "",
+        "key": "OK",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 205
+        }
+      },
+      {
+        "comment": "",
+        "key": "Over",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 291
+        }
+      },
+      {
+        "comment": "",
+        "key": "Onze ontwerpvraag",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 261
+        }
+      },
+      {
+        "comment": "",
+        "key": "Techniek",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 272
+        }
+      },
+      {
+        "comment": "",
+        "key": "Outstudy",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 242
+        }
+      },
+      {
+        "comment": "",
+        "key": "Versie %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 243
+        }
+      },
+      {
+        "comment": "",
+        "key": "Alessio",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 252
+        }
+      },
+      {
+        "comment": "",
+        "key": "Isabelle",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 253
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ties",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 254
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gemaakt door",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 256
+        }
+      },
+      {
+        "comment": "",
+        "key": "Saxion Deventer, Design Challenge",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 258
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hoe kunnen we studenten helpen om tijdens het zelfstandig studeren praktische strategieën toe te passen, zodat hun telefoon hen minder afleidt?",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 263
+        }
+      },
+      {
+        "comment": "",
+        "key": "Outstudy is ontworpen voor studenten zoals onze persona Sam: wie de strategieën wel kent, maar ze niet altijd toepast. Telefoonvrije blokken met één duidelijke taak, een parkeerlijst voor lastige vragen en een beloning na afloop.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 264
+        }
+      },
+      {
+        "comment": "",
+        "key": "Met dank aan iedereen die meedeed aan onze interviews en brainstormsessie.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 266
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gebouwd met Swift, SwiftUI en Apple's Screen Time API (FamilyControls, ManagedSettings en DeviceActivity).",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 274
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ideeën opgedaan bij de open-source apps Rewire en Reef. Er is geen code uit deze apps overgenomen.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 275
+        }
+      },
+      {
+        "comment": "",
+        "key": "Code geschreven met hulp van Claude (Anthropic).",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 276
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacy en je gegevens",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 284
+        }
+      },
+      {
+        "comment": "",
+        "key": "Privacyverklaring (website)",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 285
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hulp en contact",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 286
+        }
+      },
+      {
+        "comment": "",
+        "key": "Outstudy heeft geen account en geen internetverbinding nodig. Je blokken, notities en beloningen staan alleen op deze telefoon. Een vriendenaccount is optioneel.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 288
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,232 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Views/HomeView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Goedenacht",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "Goedemorgen",
+        "location": {
+          "startingColumn": 63,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "Goedemiddag",
+        "location": {
+          "startingColumn": 94,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "Goedenavond",
+        "location": {
+          "startingColumn": 113,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "Vandaag",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 107
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schermtijd-toegang nodig",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Outstudy heeft toestemming nodig om apps te blokkeren tijdens je studieblok.",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Toestemming geven",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "min vandaag",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "dag streak",
+        "location": {
+          "startingColumn": 97,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "dagen streak",
+        "location": {
+          "startingColumn": 115,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "munten",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Zo werkt het",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Start studieblok",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Level %lld",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld XP",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld min",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pauzetegoed",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 80
+        }
+      },
+      {
+        "comment": "",
+        "key": "Streak-freezes",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Eén taak",
+        "location": {
+          "startingColumn": 71,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Kies één concrete taak voor dit blok.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Afleiding op slot",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 93
+        }
+      },
+      {
+        "comment": "",
+        "key": "Gekozen apps gaan op slot tot het blok klaar is.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "Parkeerlijst",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schiet je iets te binnen? Parkeer het en ga door.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beloning",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Klaar? Je krijgt XP, munten en pauzetegoed.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 98
+        }
+      }
+    ]
+  },
+  "version": 1
+}

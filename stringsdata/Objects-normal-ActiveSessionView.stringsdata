@@ -1,0 +1,392 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Views/ActiveSessionView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Studieblok stoppen?",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 23
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stoppen zonder beloning",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Doorgaan",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Als je nu stopt, krijg je geen XP, munten of pauzetegoed.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pauzetegoed",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Parkeerlijst",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 113
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ronde %lld van %lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Focus",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pauze",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nog %@, klaar om %@",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 66
+        }
+      },
+      {
+        "comment": "",
+        "key": "Klaar om %@",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Op slot: %@",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 76
+        }
+      },
+      {
+        "comment": "",
+        "key": "Strikte modus",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld keer een geblokkeerde app geprobeerd",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apps vrij tot %@",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je hebt %lld minuten. Gebruik het om je apps even vrij te geven.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld min",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "Schiet je iets te binnen? Parkeer het hier en ga door.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 114
+        }
+      },
+      {
+        "comment": "",
+        "key": "Bijv. mail docent over deadline",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 117
+        }
+      },
+      {
+        "comment": "",
+        "key": "Parkeer",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 131
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop blok",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 145
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ik stop bewust met mijn studieblok",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 180
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stoppen",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 206
+        }
+      },
+      {
+        "comment": "",
+        "key": "Typ over: \"%@\"",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "Weet je het zeker? Wacht even en typ de zin hieronder over.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 188
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stoppen zonder beloning",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 196
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nog %lld seconden wachten.",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 202
+        }
+      },
+      {
+        "comment": "",
+        "key": "Doorgaan met studeren",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 210
+        }
+      },
+      {
+        "comment": "",
+        "key": "Resultaat",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 299
+        }
+      },
+      {
+        "comment": "",
+        "key": "min gefocust",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 238
+        }
+      },
+      {
+        "comment": "",
+        "key": "poging",
+        "location": {
+          "startingColumn": 89,
+          "startingLine": 239
+        }
+      },
+      {
+        "comment": "",
+        "key": "pogingen",
+        "location": {
+          "startingColumn": 103,
+          "startingLine": 239
+        }
+      },
+      {
+        "comment": "",
+        "key": "dag streak",
+        "location": {
+          "startingColumn": 85,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "dagen streak",
+        "location": {
+          "startingColumn": 103,
+          "startingLine": 240
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je beloning",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 244
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nieuwe prestaties",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 275
+        }
+      },
+      {
+        "comment": "",
+        "key": "Blok afgerond",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 229
+        }
+      },
+      {
+        "comment": "",
+        "key": "Blok gestopt",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 229
+        }
+      },
+      {
+        "comment": "",
+        "key": "XP",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 245
+        }
+      },
+      {
+        "comment": "",
+        "key": "Inclusief 20% bonus: geen pogingen",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 246
+        }
+      },
+      {
+        "comment": "",
+        "key": "Munten",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 248
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pauzetegoed",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 251
+        }
+      },
+      {
+        "comment": "",
+        "key": "Level %lld: %@",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 255
+        }
+      },
+      {
+        "comment": "",
+        "key": "Een streak-freeze heeft je streak gered",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 260
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je verdiende een streak-freeze",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 264
+        }
+      },
+      {
+        "comment": "",
+        "key": "Je bent vroeg gestopt, dus dit blok levert geen beloning op. Kies volgende keer gerust een korter blok.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 269
+        }
+      },
+      {
+        "comment": "",
+        "key": "+%lld munten per prestatie",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 286
+        }
+      },
+      {
+        "comment": "",
+        "key": "Klaar",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 294
+        }
+      }
+    ]
+  },
+  "version": 1
+}

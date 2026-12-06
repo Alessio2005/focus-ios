@@ -1,0 +1,80 @@
+{
+  "source": "/Users/runner/work/focus-ios/focus-ios/Sources/FocusApp/Views/Components.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 238
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ (jij)",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 245
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ (jij)",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 264
+        }
+      },
+      {
+        "comment": "",
+        "key": "Plaats %lld",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 265
+        }
+      },
+      {
+        "comment": "",
+        "key": "Level %lld",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 308
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld procent naar het volgende level",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 309
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 304
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld u %lld m",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 323
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld min",
+        "location": {
+          "startingColumn": 13,
+          "startingLine": 324
+        }
+      }
+    ]
+  },
+  "version": 1
+}
